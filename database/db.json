@@ -1,0 +1,68 @@
+{
+  "journalEntries": [
+    {
+      "id": "1",
+      "title": "A Productive Morning",
+      "subtitle": "Starting the day with purpose",
+      "content": "Today I woke up early and completed several important tasks before noon. Staying focused helped me make meaningful progress on my personal goals.",
+      "creationDate": "2026-11-22T08:15:00Z"
+    },
+    {
+      "id": "2",
+      "title": "A Walk in the Park",
+      "subtitle": "Finding peace outdoors",
+      "content": "I spent the evening walking through the local park. The fresh air and quiet surroundings gave me time to reflect and recharge.",
+      "creationDate": "2026-11-23T18:45:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Learning Something New",
+      "subtitle": "Growth through curiosity",
+      "content": "Today I explored a new programming concept and practiced it with a small project. The learning process was challenging but rewarding.",
+      "creationDate": "2026-11-24T14:20:00Z"
+    },
+    {
+      "title": "Notifications test",
+      "subtitle": "no-subtitle",
+      "content": "Nihil voluptas eos corrupti magna quis ex qui repudiandae voluptas quaerat vel",
+      "creationDate": "2026-11-27",
+      "id": "I7-udPcsIbo"
+    },
+    {
+      "title": "Kyro the PEVN developer",
+      "subtitle": "latest vue developer in town",
+      "content": "My code logic works and it's really amazing, getting better at this with every passing day",
+      "creationDate": "2026-11-27",
+      "id": "J5YPCoGWyxc"
+    },
+    {
+      "title": "Project enhancement",
+      "subtitle": "Create a new page",
+      "content": "Create a new page for notifications and add the ability to go to the notification and to clear both the individual and all the notifications.",
+      "creationDate": "2026-12-01",
+      "id": "hy-O1x-wnj0"
+    },
+    {
+      "title": "I hope shit works now",
+      "subtitle": "no-subtitle",
+      "content": "My logic for the notification badge seems to be functioning well",
+      "creationDate": "2026-12-02",
+      "id": "lUYjOoLVcVc"
+    },
+    {
+      "title": "Notification badge logic",
+      "subtitle": "no-subtitle",
+      "content": "worked on the notification badge to only show when there is a new notification.",
+      "creationDate": "2026-12-02",
+      "id": "ebv0FtaJ-H4"
+    },
+    {
+      "title": "Numquam duis velit quo sed aut ipsum commodo at vel eum",
+      "subtitle": "no-subtitle",
+      "content": "Reprehenderit non duis molestias impedit dolor in dolor dignissimos sed quo bea",
+      "creationDate": "2026-12-02",
+      "id": "yQJC-AtiT_4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
